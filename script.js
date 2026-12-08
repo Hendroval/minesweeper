@@ -189,6 +189,6 @@ document.addEventListener("keydown", (e) => {
 })
 
 hardmode.addEventListener("change", () => {
-    MINES = hardmode.checked ? 25 : 10;
+    MINES = hardmode.checked ? 25 : 15;
     initGame()
 })
