@@ -110,3 +110,10 @@ h1 {
   color: #cbd5e1;
   min-height: 1.2em;
 }
+
+.mode-toggle {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}

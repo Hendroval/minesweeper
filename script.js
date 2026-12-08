@@ -1,12 +1,13 @@
 const ROWS = 11;
 const COLS = 11;
-const MINES = 15;
+let MINES = 15;
 
 const boardEl = document.getElementById("board");
 const mineCountEl = document.getElementById("mine-count");
 const timerEl = document.getElementById("timer");
 const resetBtn = document.getElementById("reset-btn");
 const statusEl = document.getElementById("status");
+const hardmode = document.getElementById("hard-mode");
 
 let board = [];
 let firstClick = true;
@@ -81,7 +82,8 @@ function placeMines(safeRow, safeCol) {
   while (placed < MINES) {
     const r = Math.floor(Math.random() * ROWS);
     const c = Math.floor(Math.random() * COLS);
-    if ((r === safeRow && c === safeCol) || board[r][c].isMine) continue;
+    const isinsafezone = Math.abs(r-safeRow) <= 1 && Math.abs(c-safeCol) <= 1;
+    if (isinsafezone || board[r][c].isMine) continue;
     board[r][c].isMine = true;
     placed++;
   }
@@ -179,3 +181,14 @@ function endGame(won) {
 
 resetBtn.addEventListener("click", initGame);
 initGame();
+
+document.addEventListener("keydown", (e) => {
+    if (e.key.toLowerCase() === "r" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        initGame()
+    }
+})
+
+hardmode.addEventListener("change", () => {
+    MINES = hardmode.checked ? 25 : 10;
+    initGame()
+})

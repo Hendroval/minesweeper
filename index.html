@@ -9,7 +9,9 @@
 <body>
   <main class="game-container">
     <h1>Minesweeper</h1>
-
+    <label class="mode-toggle">
+        <input type="checkbox" id="hard-mode"/> Hard Mode (25 Mines)
+    </label>
     <div class="hud">
       <div class="stat">Mines: <span id="mine-count">15</span></div>
       <button id="reset-btn" aria-label="Restart game">🙂</button>
@@ -17,7 +19,7 @@
     </div>
 
     <div id="board" class="board" aria-label="Minesweeper board"></div>
-    <p id="status" class="status">Left-click to reveal, right-click to flag.</p>
+    <p id="status" class="status">Left-click to reveal, right-click to flag, R to reset.</p>
   </main>
 
   <script src="script.js"></script>
