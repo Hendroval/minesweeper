@@ -33,7 +33,7 @@ h1 {
   justify-content: space-between;
   margin-bottom: 14px;
   padding: 8px 12px;
-  background: #1e242b;
+  background: #434343;
   border-radius: 8px;
 }
 
@@ -58,7 +58,7 @@ h1 {
 
 .board {
   display: grid;
-  grid-template-columns: repeat(9, 36px);
+  grid-template-columns: repeat(11, 36px);
   gap: 3px;
   background: #1e242b;
   padding: 6px;
@@ -95,14 +95,14 @@ h1 {
   background: #ef4444;
 }
 
-.num-1 { color: #1d4ed8; }
-.num-2 { color: #15803d; }
-.num-3 { color: #dc2626; }
-.num-4 { color: #4338ca; }
-.num-5 { color: #991b1b; }
-.num-6 { color: #0f766e; }
-.num-7 { color: #1e293b; }
-.num-8 { color: #475569; }
+.cell.revealed.num-1 { color: #1d4ed8; }
+.cell.revealed.num-2 { color: #15803d; }
+.cell.revealed.num-3 { color: #dc2626; }
+.cell.revealed.num-4 { color: #4338ca; }
+.cell.revealed.num-5 { color: #991b1b; }
+.cell.revealed.num-6 { color: #0f766e; }
+.cell.revealed.num-7 { color: #1e293b; }
+.cell.revealed.num-8 { color: #475569; }
 
 .status {
   margin-top: 12px;

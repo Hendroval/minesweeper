@@ -1,6 +1,6 @@
-const ROWS = 9;
-const COLS = 9;
-const MINES = 10;
+const ROWS = 11;
+const COLS = 11;
+const MINES = 15;
 
 const boardEl = document.getElementById("board");
 const mineCountEl = document.getElementById("mine-count");
