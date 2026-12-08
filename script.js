@@ -30,7 +30,7 @@ function initGame() {
   mineCountEl.textContent = MINES;
   timerEl.textContent = "0";
   resetBtn.textContent = "🙂";
-  statusEl.textContent = "Left-click to reveal, right-click to flag.";
+  statusEl.textContent = "Left-click to reveal, right-click to flag, R to reset.";
   boardEl.innerHTML = "";
 
   for (let r = 0; r < ROWS; r++) {
